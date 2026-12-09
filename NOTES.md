@@ -1,0 +1,9 @@
+- Fixed city alias lookup to be case-insensitive and whitespace-safe.
+- Fixed experience parsing to use the lowest numeric bound (e.g. 0-2 and 1-3).
+- Made duplicate identity fields case-insensitive and normalized city names.
+- Removed common analytics/tracking query parameters before comparing URLs.
+- Added search(jobs, city=None, role_contains=None, fresher_only=True).
+- Added a dependency-free HTTP endpoint: python -m jobfeed.api, then GET /jobs?city=Pune&q=analyst.
+- Search results are normalized and sorted newest-first by posted_on.
+- Kept the supplied tests unchanged; did not add a framework or frontend.
+- Deployment and public GitHub push were not possible from this environment.
